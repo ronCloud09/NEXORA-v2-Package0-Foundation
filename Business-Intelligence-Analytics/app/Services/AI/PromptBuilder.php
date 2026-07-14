@@ -8,7 +8,11 @@ namespace App\Services\AI;
 class PromptBuilder
 {
         /**
+    <<<<<<< HEAD
+         * Main Nexora AI system prompt.
+    =======
          * Main Nexora system prompt.
+    >>>>>>> devtest
          */
         public function systemPrompt(): string
         {
@@ -181,7 +185,11 @@ class PromptBuilder
         }
 
         /**
+    <<<<<<< HEAD
+         * Generates concise chatbot responses.
+    =======
          * Generates natural and concise chatbot responses.
+    >>>>>>> devtest
          */
         public function chatPrompt(
                 string $question,
